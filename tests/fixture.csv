@@ -1,0 +1,10 @@
+InvoiceNo,StockCode,Description,Quantity,InvoiceDate,UnitPrice,CustomerID,Country
+100001,A,Gift A,2,2010-12-01,10,1,United Kingdom
+100001,B,Gift B,1,2010-12-01,5,1,United Kingdom
+100002,A,Gift A,3,2010-12-02,10,2,France
+100003,B,Gift B,2,2011-01-05,5,1,United Kingdom
+C100004,A,Gift A,-1,2011-01-06,10,2,France
+100005,A,Gift A,2,2011-02-01,10,3,Germany
+100006,B,Gift B,1,2011-02-04,5,,United Kingdom
+100006,B,Gift B,1,2011-02-04,5,,United Kingdom
+100007,B,Gift B,1,2011-02-04,0,3,Germany
